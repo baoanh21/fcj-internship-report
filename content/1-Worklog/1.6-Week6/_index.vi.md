@@ -1,58 +1,30 @@
 ---
 title: "Worklog Tuần 6"
-date: 2024-01-01
-weight: 1
+date: 2026-10-26
+weight: 6
 chapter: false
 pre: " <b> 1.6. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 6:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Nắm vững kiến trúc cân bằng tải (Elastic Load Balancing), tự động mở rộng (EC2 Auto Scaling) và giám sát hệ thống (Amazon CloudWatch, AWS CloudTrail).
+- Hoàn thiện kiến thức hạ tầng AWS lõi và thống nhất định hướng đề tài dự án nhóm cuối kỳ.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Tìm hiểu dịch vụ cân bằng tải Elastic Load Balancing: Application Load Balancer (ALB), Network Load Balancer (NLB) và cơ chế Health Checks | 26/10/2026 | 26/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 3 | - Nghiên cứu dịch vụ tự động mở rộng Amazon EC2 Auto Scaling: Launch Templates, Auto Scaling Groups và Scaling Policies | 27/10/2026 | 27/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - **Thực hành:** <br>&emsp; + Cấu hình ALB phân phối lưu lượng truy cập đến cụm nhiều EC2 Instances đặt tại các Availability Zones khác nhau <br>&emsp; + Kiểm thử cơ chế Health Check tự động loại bỏ node lỗi | 28/10/2026 | 28/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 5 | - Tìm hiểu dịch vụ giám sát hệ thống Amazon CloudWatch (Metrics, Logs, Alarms, Dashboards) và kiểm toán hoạt động AWS CloudTrail | 29/10/2026 | 29/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 6 | - **[Trực tiếp tại văn phòng AWS – Tầng 26]** Làm việc tại văn phòng AWS <br> - **Thực hành:** Tạo CloudWatch Alarm gửi cảnh báo qua Amazon SNS <br> - Thảo luận cùng các thành viên trong nhóm để thống nhất định hướng đề tài dự án | 30/10/2026 | 30/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 7 | - Hệ thống hóa toàn bộ kiến thức hạ tầng lõi (VPC, EC2, S3, RDS, ELB, Auto Scaling, CloudWatch) phục vụ giai đoạn triển khai dự án | 31/10/2026 | 31/10/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Kết quả đạt được tuần 6:
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
 
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Phân biệt được ứng dụng của Application Load Balancer (Layer 7) và Network Load Balancer (Layer 4) trong kiến trúc phân tán.
+- Triển khai thành công ALB kết hợp Target Groups phân phối tải đồng đều qua nhiều Availability Zones và tự động điều hướng khi một máy chủ gặp sự cố.
+- Nắm vững cách cấu hình Launch Templates và Auto Scaling Policies để hệ thống tự động co giãn tài nguyên theo mức tải CPU/mạng.
+- Thiết lập thành công CloudWatch Alarm tích hợp Amazon SNS để gửi thông báo cảnh báo tức thời khi chỉ số vượt ngưỡng.
+- Hoàn tất giai đoạn đào tạo nền tảng 6 tuần và thống nhất cùng nhóm lựa chọn đề tài triển khai nền tảng thương mại điện tử **ProShop v2** trên AWS.

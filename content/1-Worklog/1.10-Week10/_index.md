@@ -1,57 +1,29 @@
 ---
 title: "Week 10 Worklog"
-date: 2024-01-01
-weight: 2
+date: 2026-11-23
+weight: 10
 chapter: false
 pre: " <b> 1.10. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 10 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+- Synthesize acquired AWS technical knowledge and ProShop v2 implementation outcomes into the Corporate Semester Internship Report.
+- Standardize the Vietnamese deployment architecture diagram, verify console evidence, and submit the report on time per UMT Faculty of IT guidelines.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Monday | - Consolidate technical knowledge learned at the internship host (Chapter 2) <br> - Document the ProShop v2 deployment architecture analysis (Chapters 3 and 4) | 11/23/2026 | 11/23/2026 | <https://cloudjourney.awsfcaj.com/> |
+| Tuesday | - Design and standardize the Vietnamese deployment architecture diagram (**Figure 4.1**) in Draw.io detailing ProShop v2 request flows and AWS services | 11/24/2026 | 11/24/2026 | <https://cloudjourney.awsfcaj.com/> |
+| Wednesday | - **[Onsite at AWS Office – Floor 26]** Work at the AWS office <br> - Cross-check consistency across the internship report, architecture diagram, and AWS Console screenshots | 11/25/2026 | 11/25/2026 | <https://cloudjourney.awsfcaj.com/> |
+| Thursday | - Proofread document formatting and the team responsibility matrix <br> - Review grading rubric criteria for the Corporate Internship Report per UMT Faculty of IT standards | 11/26/2026 | 11/26/2026 | <https://cloudjourney.awsfcaj.com/> |
+| Friday | - Finalize the digital copy of the Corporate Internship Report <br> - Prepare the printed copy for submission to the Faculty office ahead of the deadline | 11/27/2026 | 11/27/2026 | <https://cloudjourney.awsfcaj.com/> |
+| Saturday | - Submit the Corporate Internship Report <br> - Summarize November completion milestones for all team project deliverables | 11/28/2026 | 11/28/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Week 10 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+- Completed all chapters of the Corporate Internship Report, clearly separating foundational AWS knowledge from the ProShop v2 implementation.
+- Produced a clean Vietnamese deployment architecture diagram (**Figure 4.1**) aligned with report terminology and actual infrastructure settings.
+- Verified all AWS Management Console evidence screenshots (EC2, S3, SES, IAM, VPC) for accuracy and consistency.
+- Submitted both digital and hard copies of the Corporate Internship Report on time per university requirements.

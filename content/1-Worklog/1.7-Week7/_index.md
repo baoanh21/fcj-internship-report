@@ -1,57 +1,30 @@
 ---
 title: "Week 7 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-11-02
+weight: 7
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 7 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+- Kick off the **ProShop v2** team project, finalize functional scope, assign member responsibilities, and analyze system requirements.
+- Apply the AWS Well-Architected Framework and build a monthly operational cost estimate using the AWS Pricing Calculator.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Day | Task | Start Date | Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Monday | - Hold team kickoff meeting for the **ProShop v2** e-commerce platform project <br> - Align on objectives, scope, and member role assignments | 11/02/2026 | 11/02/2026 | <https://cloudjourney.awsfcaj.com/> |
+| Tuesday | - Take on the role of **Member 5** (Technical Proposal, Operational Runbook, and Report Framework) <br> - Analyze functional and non-functional system requirements | 11/03/2026 | 11/03/2026 | <https://cloudjourney.awsfcaj.com/> |
+| Wednesday | - **[Onsite at AWS Office – Floor 26]** Work at the AWS office <br> - Conduct in-person team meeting to lock down feature scope, task breakdown, and cloud deployment architecture for ProShop v2 | 11/04/2026 | 11/04/2026 | <https://cloudjourney.awsfcaj.com/> |
+| Thursday | - Study the **AWS Well-Architected Framework** (6 architectural pillars) to guide solution design decisions | 11/05/2026 | 11/05/2026 | <https://docs.aws.amazon.com/> |
+| Friday | - Use **AWS Pricing Calculator** to itemize resource configurations and estimate monthly operating costs in `ap-southeast-1` | 11/06/2026 | 11/06/2026 | <https://docs.aws.amazon.com/> |
+| Saturday | - Finalize the technical Proposal document <br> - Review and align on the budget estimation with team members | 11/07/2026 | 11/07/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Week 7 Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Successfully created and configured an AWS Free Tier account.
-
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
-
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
-
-* Used AWS CLI to perform basic operations such as:
-
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
-
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+- Established clear ownership as **Member 5**, responsible for authoring the Technical Proposal, Operational Runbook, and report framework.
+- Completed functional and non-functional requirement specifications (performance, security, cost efficiency, maintainability) for ProShop v2.
+- Mapped the 6 pillars of the AWS Well-Architected Framework to the target stack: Amazon EC2, Amazon S3, Amazon SES, AWS IAM, and MongoDB Atlas.
+- Produced an itemized monthly cost estimate using AWS Pricing Calculator for `ap-southeast-1`, keeping resource sizing within internship budget limits.
+- Delivered the finalized Technical Proposal approved by all team members.

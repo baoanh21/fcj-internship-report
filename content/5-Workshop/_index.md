@@ -1,31 +1,26 @@
 ---
-title: "Workshop"
-date: 2024-01-01
+title: "ProShop v2 Workshop"
+date: 2026-11-29
 weight: 5
 chapter: false
 pre: " <b> 5. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
 
-# Secure Hybrid Access to S3 using VPC Endpoints
+## Deploy ProShop v2 on AWS
 
-#### Overview
+This workshop documents the deployment path described in the internship report: a three-tier web application in `ap-southeast-1` using EC2, S3, SES, IAM and MongoDB Atlas. It is a runbook, not evidence that every AWS resource is currently running.
 
-**AWS PrivateLink** provides private connectivity to AWS services from VPCs and your on-premises networks, without exposing your traffic to the Public Internet.
+> **Cost and security:** AWS resources can incur charges. Use the workshop account, review AWS Budgets, avoid storing credentials in this repository, and complete the cleanup step when finished.
 
-In this lab, you will learn how to create, configure, and test VPC endpoints that enable your workloads to reach AWS services without traversing the Public Internet.
+## Workshop steps
 
-You will create two types of endpoints to access Amazon S3: a Gateway VPC endpoint, and an Interface VPC endpoint. These two types of VPC endpoints offer different benefits depending on if you are accessing Amazon S3 from the cloud or your on-premises location
-+ **Gateway** - Create a gateway endpoint to send traffic to Amazon S3 or DynamoDB using private IP addresses.You route traffic from your VPC to the gateway endpoint using route tables.
-+ **Interface** - Create an interface endpoint to send traffic to endpoint services that use a Network Load Balancer to distribute traffic. Traffic destined for the endpoint service is resolved using DNS.
-
-#### Content
-
-1. [Workshop overview](5.1-Workshop-overview)
-2. [Prerequiste](5.2-Prerequiste/)
-3. [Access S3 from VPC](5.3-S3-vpc/)
-4. [Access S3 from On-premises](5.4-S3-onprem/)
-5. [VPC Endpoint Policies (Bonus)](5.5-Policy/)
-6. [Clean up](5.6-Cleanup/)
+1. [Overview and architecture](5.1-Workshop-overview/)
+2. [Prerequisites](5.2-Prerequisites/)
+3. [Create the VPC and public subnet](5.3-VPC/)
+4. [Create the EC2 IAM role](5.4-IAM-Role/)
+5. [Configure S3 and SES](5.5-S3-SES/)
+6. [Launch EC2 and connect with SSM](5.6-EC2-SSM/)
+7. [Deploy the application](5.7-App-Deployment/)
+8. [Connect MongoDB Atlas](5.8-MongoDB-Atlas/)
+9. [Run end-to-end tests and troubleshoot](5.9-E2E-Troubleshooting/)
+10. [Clean up resources](5.10-Cleanup/)

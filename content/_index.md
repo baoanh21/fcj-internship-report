@@ -8,30 +8,26 @@ chapter: false
     
 # Internship Report
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
-
 ### Student Information:
-&emsp; **Full Name:** Nguyen Van A
+&emsp; **Full Name:** Nguyen Bao Anh
 
-&emsp; **Phone Number:** 0989888999 
+&emsp; **Student ID:** 2302700386
 
-&emsp; **Email:** Anguyenvan@gmail.com
+&emsp; **Phone Number:** 0703434251
 
-&emsp; **University:** Ho Chi Minh City University of Technology and Education
+&emsp; **Email:** ngbaoanh2192005@gmail.com
 
-&emsp; **Major:** Information Technology
+&emsp; **University:** University of Management and Technology (UMT)
 
-&emsp; **Class:** AWS082025
+&emsp; **Major:** Information Technology (Software Engineering)
 
-&emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
+&emsp; **Internship Company:** Amazon Web Services (AWS) Vietnam
 
-&emsp; **Internship Position:** Workforce Bootcamp - First Cloud AI Journey
+&emsp; **Internship Position:** AWS First Cloud AI Journey (FCAJ) Intern
 
-&emsp; **Internship Duration:** From 12/08/2025 to 12/11/2025
+&emsp; **Internship Duration:** From 21/09/2026 to 21/12/2026
 
-![Your profile picture](/images/avatar.png)
+!![Ảnh đại diện](/images/avatar.jpg)
 
 ### Report Content
 

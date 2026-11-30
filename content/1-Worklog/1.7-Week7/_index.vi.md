@@ -1,59 +1,30 @@
 ---
 title: "Worklog Tuần 7"
-date: 2024-01-01
-weight: 1
+date: 2026-11-02
+weight: 7
 chapter: false
 pre: " <b> 1.7. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 7:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Khởi động dự án nhóm **ProShop v2**, chốt phạm vi chức năng, phân công vai trò thành viên và phân tích yêu cầu hệ thống.
+- Áp dụng bộ khung chuẩn AWS Well-Architected Framework và lập bảng dự toán chi phí vận hành trên AWS Pricing Calculator.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Họp nhóm thực tập khởi động dự án nền tảng thương mại điện tử **ProShop v2** <br> - Thống nhất mục tiêu, phạm vi và phân công vai trò từng thành viên | 02/11/2026 | 02/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 3 | - Đảm nhận vai trò **Thành viên 5** (Proposal, Runbook vận hành và khung báo cáo) <br> - Phân tích yêu cầu nghiệp vụ và yêu cầu phi chức năng của hệ thống | 03/11/2026 | 03/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - **[Trực tiếp tại văn phòng AWS – Tầng 26]** Làm việc tại văn phòng AWS <br> - Họp nhóm trực tiếp để chốt phạm vi chức năng, phân chia công việc chi tiết và phác thảo kiến trúc triển khai ProShop v2 trên Cloud | 04/11/2026 | 04/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 5 | - Nghiên cứu bộ khung chuẩn **AWS Well-Architected Framework** (6 trụ cột kiến trúc) để áp dụng vào thiết kế giải pháp dự án | 05/11/2026 | 05/11/2026 | <https://docs.aws.amazon.com/> |
+| 6 | - Sử dụng công cụ **AWS Pricing Calculator** để bóc tách cấu hình tài nguyên và lập bảng dự toán chi phí vận hành dự kiến tại Region `ap-southeast-1` | 06/11/2026 | 06/11/2026 | <https://docs.aws.amazon.com/> |
+| 7 | - Hoàn thiện tài liệu Proposal kỹ thuật <br> - Thống nhất phương án dự toán ngân sách cùng các thành viên trong nhóm | 07/11/2026 | 07/11/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Kết quả đạt được tuần 7:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Xác định rõ vai trò **Thành viên 5** trong nhóm thực tập, chịu trách nhiệm xây dựng tài liệu Proposal, quy trình vận hành (Runbook) và chuẩn hóa khung báo cáo kỹ thuật.
+- Hoàn tất việc phân tích yêu cầu chức năng và phi chức năng (hiệu năng, bảo mật, chi phí, khả năng mở rộng) cho nền tảng ProShop v2.
+- Áp dụng 6 trụ cột của AWS Well-Architected Framework vào định hướng lựa chọn dịch vụ: Amazon EC2, Amazon S3, Amazon SES, AWS IAM và MongoDB Atlas.
+- Bóc tách chi tiết chi phí hàng tháng trên AWS Pricing Calculator tại Region Singapore (`ap-southeast-1`), đảm bảo tối ưu hóa chi phí trong phạm vi ngân sách thực tập.
+- Hoàn thiện và bàn giao tài liệu Proposal kỹ thuật được cả nhóm thống nhất thông qua.

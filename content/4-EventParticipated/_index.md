@@ -1,44 +1,23 @@
 ---
 title: "Events Participated"
-date: 2024-01-01
+date: 2026-10-02
 weight: 4
 chapter: false
 pre: " <b> 4. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** for your report, including this warning.
-{{% /notice %}}
+During my internship, I participated in an insightful AWS community event that provided valuable perspectives on cloud architecture, engineering culture, and the role of AI in modern software development.
 
-> In this section, you should list and describe in detail the events you have participated in during your internship or work experience.  
-> 
-> Each event should be presented in the format Event 1, Event 2, Event 3…, along with the following details:
-> * Event name
-> * Date and time
-> * Location (if applicable)
-> * Your role in the event (attendee, event support, speaker, etc.)
-> * A brief description of the event’s content and main activities
-> * Outcomes or value gained (lessons learned, new skills, contribution to the team/project)
-> * This listing helps demonstrate your actual participation as well as the soft skills and experience you have gained from each event.
+### [Event 1 - Fireside Chat with Dr. Werner: Navigating the Future of Cloud & AI in Vietnam](4.1-Event1/)
 
-During my internship, I participated in two events. Each one was a memorable experience that provided new, interesting, and useful knowledge, along with gifts and wonderful moments.
+&emsp;**Event Name:** Fireside Chat with Dr. Werner: Navigating the Future of Cloud & AI in Vietnam  
 
-### [Event 1](4.1-Event1/)  
-&emsp;**Event Name:** GenAI-powered App-DB Modernization workshop  
+&emsp;**Date & Time:** October 2, 2026 (Morning session)  
 
-&emsp;**Date & Time:** 09:00, August 13, 2025  
-
-&emsp;**Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
+&emsp;**Location:** AWS Vietnam Office (Bitexco Financial Tower, Ho Chi Minh City) / Online via AWS Study Group  
 
 &emsp;**Role:** Attendee  
 
----
+&emsp;**Description:** A fireside chat featuring Dr. Werner Vogels (VP & CTO of Amazon.com) hosted by AWS Vietnam and AWS Study Group, discussing the evolution of distributed systems at AWS, the five qualities of a *Renaissance Developer* in the AI era, and AI-accelerated prototyping within the *Working Backwards* process.  
 
-### [Event 2](4.2-Event2/)  
-&emsp;**Event Name:** GenAI-powered App-DB Modernization workshop  
-
-&emsp;**Date & Time:** 09:00, August 13, 2025  
-
-&emsp;**Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
-
-&emsp;**Role:** Attendee  
+&emsp;**Outcomes:** Gained a deeper understanding of resilient system design (`p99.9` latency, Game Days, pay-as-you-go economics), stronger technical communication and ownership habits when working with AI coding tools, and cloud-native best practices applied directly to our team's **ProShop v2** project.

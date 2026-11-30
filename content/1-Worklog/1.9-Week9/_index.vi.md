@@ -1,59 +1,30 @@
 ---
 title: "Worklog Tuần 9"
-date: 2024-01-01
-weight: 1
+date: 2026-11-16
+weight: 9
 chapter: false
 pre: " <b> 1.9. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 9:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Triển khai mã nguồn ProShop v2 lên máy chủ AWS EC2 (`ap-southeast-1`), kiểm thử tích hợp các dịch vụ AWS và theo dõi vận hành trên CloudWatch.
+- Biên soạn hoàn chỉnh tài liệu hướng dẫn vận hành và xử lý sự cố (**Operational Runbook**) cho hệ thống.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Phối hợp triển khai mã nguồn ProShop v2 lên máy chủ AWS EC2 (`ap-southeast-1`) <br> - Kiểm tra cấu hình biến môi trường (`.env`) và tệp cấu hình Nginx | 16/11/2026 | 16/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 3 | - Thực hiện kiểm thử tích hợp các luồng chức năng chính: đăng ký tài khoản, tải hình ảnh sản phẩm lên Amazon S3 và gửi email xác nhận qua Amazon SES | 17/11/2026 | 17/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - Theo dõi chỉ số vận hành máy chủ trên **Amazon CloudWatch Metrics** <br> - Kiểm tra log ứng dụng trên PM2 và Nginx để xử lý kịp thời các lỗi phát sinh | 18/11/2026 | 18/11/2026 | <https://docs.aws.amazon.com/> |
+| 5 | - Biên soạn tài liệu hướng dẫn vận hành và xử lý sự cố (**Operational Runbook**) cho hệ thống ProShop v2 (quy trình khởi động, kiểm tra sức khỏe, sao lưu và khôi phục) | 19/11/2026 | 19/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 6 | - **[Trực tiếp tại văn phòng AWS – Tầng 26]** Làm việc tại văn phòng AWS <br> - Cùng nhóm rà soát tiến độ triển khai hệ thống ProShop v2, kiểm tra tài nguyên đang chạy và tối ưu chi phí vận hành (FinOps) | 20/11/2026 | 20/11/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 7 | - Tổng hợp kết quả kiểm thử tích hợp <br> - Hoàn thiện bộ tài liệu Runbook vận hành phục vụ nghiệm thu nội bộ nhóm | 21/11/2026 | 21/11/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Kết quả đạt được tuần 9:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Triển khai thành công ứng dụng ProShop v2 hoạt động ổn định trên môi trường AWS EC2 tại Region `ap-southeast-1`.
+- Xác nhận toàn bộ luồng nghiệp vụ tích hợp với AWS vận hành trơn tru: upload ảnh sản phẩm trực tiếp lên S3 Bucket và gửi email giao dịch qua SES thành công.
+- Giám sát hiệu năng CPU, bộ nhớ và lưu lượng mạng qua Amazon CloudWatch, đồng thời khắc phục triệt để các lỗi cấu hình reverse proxy trên Nginx.
+- Hoàn thiện bộ tài liệu **Operational Runbook** chi tiết bao gồm danh mục lệnh quản trị PM2/Nginx, quy trình xử lý sự cố thường gặp và checklist kiểm tra định kỳ.
+- Rà soát cùng nhóm tại văn phòng AWS để tắt các tài nguyên thử nghiệm dư thừa, tối ưu hóa chi phí vận hành thực tế.

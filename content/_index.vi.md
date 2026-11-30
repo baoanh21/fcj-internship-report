@@ -6,35 +6,34 @@ chapter: false
 ---
 
 # Báo cáo thực tập
+
 ### Thông tin sinh viên:
-&emsp; **Họ và tên:** Nguyễn Văn A
+&emsp; **Họ và tên:** Nguyễn Bảo Anh
 
-&emsp; **Số điện thoại:** 0989888999
+&emsp; **MSSV:** 2302700386
 
-&emsp; **Email:** Anguyenvan@gmail.com
+&emsp; **Số điện thoại:** 0703434251
 
-&emsp; **Trường:** Đại học Sư phạm Kỹ thuật TP.HCM
+&emsp; **Email:** ngbaoanh2192005@gmail.com
 
-&emsp; **Ngành:** Công nghệ thông tin
+&emsp; **Trường:** Trường Đại học Quản lý và Công nghệ TP.HCM (UMT)
 
-&emsp; **Lớp:** AWS082025
+&emsp; **Ngành:** Công nghệ thông tin (Công nghệ phần mềm)
 
-&emsp; **Công ty thực tập:** Công ty TNHH Amazon Web Services Viet Nam
+&emsp; **Đơn vị thực tập:** Amazon Web Services (AWS) Vietnam
 
-&emsp; **Vị trí thực tập:** Workforce Bootcamp - First Cloud AI Journey
+&emsp; **Vị trí thực tập:** Thực tập sinh AWS First Cloud AI Journey (FCAJ)
 
-&emsp; **Thời gian thực tập:** Từ ngày 12/08/2025 đến ngày 12/11/2025
+&emsp; **Thời gian thực tập:** Từ 21/09/2026 đến 21/12/2026
 
-![Ảnh đại diện của bạn](/images/avatar.png)
-
-
+![Ảnh đại diện](/images/avatar.jpg)
 
 ### Nội dung báo cáo
 
-1.  [Worklog](1-Worklog/)
-2.  [Proposal](2-Proposal/)
-3.  [Các bài blogs đã đăng](3-BlogsPosted/)
-4.  [Các events đã tham gia](4-EventParticipated/)
+1.  [Nhật ký thực tập (Worklog)](1-Worklog/)
+2.  [Đề xuất dự án (Proposal)](2-Proposal/)
+3.  [Bài viết kỹ thuật (BlogsPosted)](3-BlogsPosted/)
+4.  [Sự kiện đã tham gia (Events Participated)](4-EventParticipated/)
 5.  [Workshop](5-Workshop/)
-6.  [Tự đánh giá](6-Self-evaluation/)
-7.  [Chia sẻ, đóng góp ý kiến](7-Feedback/)
+6.  [Tự đánh giá (Self-evaluation)](6-Self-evaluation/)
+7.  [Chia sẻ và phản hồi (Sharing and Feedback)](7-Feedback/)

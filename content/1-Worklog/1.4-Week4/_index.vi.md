@@ -1,59 +1,30 @@
 ---
 title: "Worklog Tuần 4"
-date: 2024-01-01
-weight: 1
+date: 2026-10-12
+weight: 4
 chapter: false
 pre: " <b> 1.4. </b> "
 ---
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
-
 
 ### Mục tiêu tuần 4:
 
-* Kết nối, làm quen với các thành viên trong First Cloud AI Journey.
-* Hiểu dịch vụ AWS cơ bản, cách dùng console & CLI.
+- Nắm vững các dịch vụ lưu trữ cốt lõi trên AWS bao gồm Amazon EBS (Block Storage), Amazon EFS (File Storage) và Amazon S3 (Object Storage).
+- Thực hành quản lý vòng đời dữ liệu S3, mở rộng ổ đĩa EBS và phân phối nội dung tĩnh hiệu năng cao qua Amazon CloudFront.
 
 ### Các công việc cần triển khai trong tuần này:
-| Thứ | Công việc                                                                                                                                                                                   | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu                            |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ | --------------- | ----------------------------------------- |
-| 2   | - Làm quen với các thành viên FCAJ <br> - Đọc và lưu ý các nội quy, quy định tại đơn vị thực tập                                                                                             | 11/08/2025   | 11/08/2025      |
-| 3   | - Tìm hiểu AWS và các loại dịch vụ <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                            | 12/08/2025   | 12/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Tạo AWS Free Tier account <br> - Tìm hiểu AWS Console & AWS CLI <br> - **Thực hành:** <br>&emsp; + Tạo AWS account <br>&emsp; + Cài AWS CLI & cấu hình <br> &emsp; + Cách sử dụng AWS CLI | 13/08/2025   | 13/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Tìm hiểu EC2 cơ bản: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - Các cách remote SSH vào EC2 <br> - Tìm hiểu Elastic IP   <br>                  | 14/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Thực hành:** <br>&emsp; + Tạo EC2 instance <br>&emsp; + Kết nối SSH <br>&emsp; + Gắn EBS volume                                                                                         | 15/08/2025   | 15/08/2025      | <https://cloudjourney.awsstudygroup.com/> |
-
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
+| --- | --- | --- | --- | --- |
+| 2 | - Tìm hiểu giải pháp lưu trữ khối Amazon EBS <br> - Phân biệt các loại ổ đĩa (`gp3`, `io2`) và cơ chế tạo EBS Snapshot sao lưu dữ liệu | 12/10/2026 | 12/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 3 | - **Thực hành:** <br>&emsp; + Gắn thêm ổ đĩa EBS vào máy chủ EC2 <br>&emsp; + Mở rộng dung lượng phân vùng trên hệ điều hành Linux <br>&emsp; + Khôi phục dữ liệu từ EBS Snapshot | 13/10/2026 | 13/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 4 | - Nghiên cứu dịch vụ lưu trữ đối tượng Amazon S3: Buckets, Objects, Versioning, Bucket Policies và cơ chế Block Public Access | 14/10/2026 | 14/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 5 | - Tìm hiểu các lớp lưu trữ S3 Storage Classes (Standard, Intelligent-Tiering, Glacier) <br> - Thiết lập S3 Lifecycle Rules tự động chuyển đổi lớp lưu trữ và xóa dữ liệu hết hạn | 15/10/2026 | 15/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 6 | - **[Trực tiếp tại văn phòng AWS – Tầng 26]** Làm việc tại văn phòng AWS <br> - **Thực hành:** Triển khai lưu trữ tài nguyên tĩnh trên Amazon S3 kết hợp mạng phân phối nội dung Amazon CloudFront | 16/10/2026 | 16/10/2026 | <https://cloudjourney.awsfcaj.com/> |
+| 7 | - So sánh đặc điểm kỹ thuật, độ trễ và chi phí giữa EBS, EFS và S3 <br> - Tổng kết kiến thức tuần 4 | 17/10/2026 | 17/10/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 ### Kết quả đạt được tuần 4:
 
-* Hiểu AWS là gì và nắm được các nhóm dịch vụ cơ bản: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
-
-* Đã tạo và cấu hình AWS Free Tier account thành công.
-
-* Làm quen với AWS Management Console và biết cách tìm, truy cập, sử dụng dịch vụ từ giao diện web.
-
-* Cài đặt và cấu hình AWS CLI trên máy tính bao gồm:
-  * Access Key
-  * Secret Key
-  * Region mặc định
-  * ...
-
-* Sử dụng AWS CLI để thực hiện các thao tác cơ bản như:
-
-  * Kiểm tra thông tin tài khoản & cấu hình
-  * Lấy danh sách region
-  * Xem dịch vụ EC2
-  * Tạo và quản lý key pair
-  * Kiểm tra thông tin dịch vụ đang chạy
-  * ...
-
-* Có khả năng kết nối giữa giao diện web và CLI để quản lý tài nguyên AWS song song.
-* ...
-
-
+- Phân biệt được các loại ổ đĩa EBS (`gp3`, `io2`) và thực hành thành công thao tác gắn volume, mở rộng phân vùng Linux không gián đoạn dịch vụ cũng như khôi phục từ Snapshot.
+- Làm chủ các tính năng bảo mật và quản trị trên Amazon S3 như Versioning, Bucket Policy và Block Public Access.
+- Biết cách tối ưu chi phí lưu trữ dài hạn bằng S3 Storage Classes và cấu hình quy tắc tự động S3 Lifecycle Rules.
+- Triển khai thành công mô hình kết hợp Amazon S3 và Amazon CloudFront để phân phối tệp tĩnh với tốc độ phản hồi nhanh và bảo mật.
+- Hệ thống hóa được bảng tiêu chí lựa chọn giữa EBS, EFS và S3 cho từng thành phần của ứng dụng web.
